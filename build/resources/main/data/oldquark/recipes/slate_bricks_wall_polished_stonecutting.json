@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:polished_slate"
+    },
+    "result": "oldquark:slate_bricks_wall",
+    "count": 1
+}

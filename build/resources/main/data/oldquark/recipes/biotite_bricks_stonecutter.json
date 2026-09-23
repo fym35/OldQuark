@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:biotite_block"
+    },
+    "result": "oldquark:biotite_bricks",
+    "count": 1
+}

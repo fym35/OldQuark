@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:slate_pavement"
+        }
+    },
+    "result": {
+        "item": "oldquark:slate_pavement_wall",
+        "count": 6
+    }
+}

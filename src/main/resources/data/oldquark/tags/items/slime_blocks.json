@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:slime_block",
+    "oldquark:red_slime_block",
+    "oldquark:blue_slime_block",
+    "oldquark:cyan_slime_block",
+    "oldquark:magenta_slime_block",
+    "oldquark:yellow_slime_block"
+  ]
+}

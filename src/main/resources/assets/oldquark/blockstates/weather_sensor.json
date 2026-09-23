@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "inverted=false": { "model": "oldquark:block/weather_sensor" },
+    "inverted=true": { "model": "oldquark:block/weather_sensor_inverted" }
+  }
+}

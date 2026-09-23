@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "oldquark:block/bamboo_block_top",
+        "side": "oldquark:block/bamboo_block"
+    }
+}

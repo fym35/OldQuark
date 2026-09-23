@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "axis=y":  { "model": "oldquark:block/basalt_pillar" },
+        "axis=z":   { "model": "oldquark:block/basalt_pillar", "x": 90 },
+        "axis=x":   { "model": "oldquark:block/basalt_pillar", "x": 90, "y": 90 }
+    }
+}

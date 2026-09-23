@@ -1,0 +1,7 @@
+Java Launcher: /home/konggdev/.sdkman/candidates/java/17.0.12-tem/bin/java
+Arguments: '--inJar, /tmp/cursor-sandbox-cache/bb15535c35ca1f7447c9fee330a71085/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.22/forge-1.20.1-47.4.22-injected.jar, --outJar, /tmp/cursor-sandbox-cache/bb15535c35ca1f7447c9fee330a71085/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.22_mapped_official_1.20.1/forge-1.20.1-47.4.22_mapped_official_1.20.1.jar, --logFile, accesstransform.log, --atFile, /home/konggdev/Projects/OldQuark/build/_atJar_4/parent_at.cfg'
+Classpath:
+ - /tmp/cursor-sandbox-cache/bb15535c35ca1f7447c9fee330a71085/gradle/caches/forge_gradle/maven_downloader/net/minecraftforge/accesstransformers/8.2.14/accesstransformers-8.2.14-fatjar.jar
+Working directory: /home/konggdev/Projects/OldQuark/build/_atJar_4
+Main class: net.minecraftforge.accesstransformer.TransformerProcessor
+====================================

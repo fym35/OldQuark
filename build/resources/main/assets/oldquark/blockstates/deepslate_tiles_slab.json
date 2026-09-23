@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "oldquark:block/deepslate_tiles_slab" },
+        "type=top": { "model": "oldquark:block/deepslate_tiles_slab_top" },
+        "type=double": { "model": "oldquark:block/deepslate_tiles" }
+    }
+}

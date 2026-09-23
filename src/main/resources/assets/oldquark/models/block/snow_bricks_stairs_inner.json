@@ -1,0 +1,8 @@
+{
+    "parent": "block/inner_stairs",
+    "textures": {
+        "bottom": "oldquark:block/snow_bricks",
+        "top": "oldquark:block/snow_bricks",
+        "side": "oldquark:block/snow_bricks"
+    }
+}

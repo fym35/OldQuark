@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:nether_bricks"
+        },
+        {
+            "item": "minecraft:nether_bricks"
+        },
+        {
+            "item": "minecraft:nether_bricks"
+        },
+        {
+            "item": "minecraft:fire_charge"
+        }
+    ],
+    "result": {
+        "item": "oldquark:charred_nether_bricks",
+        "count": 3
+    }
+}

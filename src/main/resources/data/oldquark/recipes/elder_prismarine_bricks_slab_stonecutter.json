@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:elder_prismarine_bricks"
+    },
+    "result": "oldquark:elder_prismarine_bricks_slab",
+    "count": 2
+}

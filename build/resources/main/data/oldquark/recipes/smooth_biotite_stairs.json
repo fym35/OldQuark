@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#  ",
+        "## ",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:smooth_biotite"
+        }
+    },
+    "result": {
+        "item": "oldquark:smooth_biotite_stairs",
+        "count": 4
+    }
+}

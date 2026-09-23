@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:shallow_dirt"
+        }
+    },
+    "result": {
+        "item": "oldquark:shallow_dirt_wall",
+        "count": 6
+    }
+}

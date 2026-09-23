@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#  ",
+        "## ",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:slate"
+        }
+    },
+    "result": {
+        "item": "oldquark:slate_stairs",
+        "count": 4
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/stairs",
+    "textures": {
+        "bottom": "oldquark:block/magma_bricks",
+        "top": "oldquark:block/magma_bricks",
+        "side": "oldquark:block/magma_bricks"
+    }
+}

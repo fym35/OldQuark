@@ -1,0 +1,6 @@
+{
+  "parent": "oldquark:block/speleothem_big",
+  "textures": {
+    "block": "block/netherrack"
+  }
+}

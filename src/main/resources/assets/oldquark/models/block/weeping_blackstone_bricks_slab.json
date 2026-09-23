@@ -1,0 +1,8 @@
+{
+    "parent": "block/slab",
+    "textures": {
+        "bottom": "oldquark:block/weeping_blackstone_bricks",
+        "top": "oldquark:block/weeping_blackstone_bricks",
+        "side": "oldquark:block/weeping_blackstone_bricks"
+    }
+}

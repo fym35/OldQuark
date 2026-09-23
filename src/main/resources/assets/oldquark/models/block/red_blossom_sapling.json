@@ -1,0 +1,28 @@
+{
+    "ambientocclusion": false,
+    "render_type": "minecraft:cutout",
+    "textures": {
+        "texture": "oldquark:block/red_blossom_sapling",
+        "particle": "oldquark:block/red_blossom_sapling"
+    },
+    "elements": [
+        {
+            "from": [0, 0, 8],
+            "to": [16, 16, 8],
+            "shade": false,
+            "faces": {
+                "north": { "texture": "#texture" },
+                "south": { "texture": "#texture" }
+            }
+        },
+        {
+            "from": [8, 0, 0],
+            "to": [8, 16, 16],
+            "shade": false,
+            "faces": {
+                "west": { "texture": "#texture" },
+                "east": { "texture": "#texture" }
+            }
+        }
+    ]
+}

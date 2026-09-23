@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:vanilla_basalt_bricks"
+    },
+    "result": "oldquark:vanilla_basalt_bricks_stairs",
+    "count": 1
+}

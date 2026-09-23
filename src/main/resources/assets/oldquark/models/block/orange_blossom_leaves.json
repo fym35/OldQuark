@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/leaves",
+    "textures": {
+        "all": "oldquark:block/orange_blossom_leaves"
+    }
+}

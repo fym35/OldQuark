@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:polished_basalt"
+        }
+    },
+    "result": {
+        "item": "oldquark:basalt_pavement",
+        "count": 9
+    }
+}

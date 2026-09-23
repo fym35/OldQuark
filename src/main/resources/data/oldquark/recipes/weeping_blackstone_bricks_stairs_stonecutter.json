@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:weeping_blackstone_bricks"
+    },
+    "result": "oldquark:weeping_blackstone_bricks_stairs",
+    "count": 1
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "oldquark:block/speleothem_medium",
+  "textures": {
+    "block": "block/diorite"
+  }
+}

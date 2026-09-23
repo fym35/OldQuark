@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "oldquark:block/twisted_blackstone_bricks_slab" },
+        "type=top": { "model": "oldquark:block/twisted_blackstone_bricks_slab_top" },
+        "type=double": { "model": "oldquark:block/twisted_blackstone_bricks" }
+    }
+}

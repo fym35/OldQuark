@@ -1,0 +1,8 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:cobbedstone"
+    },
+    "result": "oldquark:cobbedstone_slab",
+    "count": 2
+}

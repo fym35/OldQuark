@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "oldquark:block/marble_slab" },
+        "type=top": { "model": "oldquark:block/marble_slab_top" },
+        "type=double": { "model": "oldquark:block/marble" }
+    }
+}

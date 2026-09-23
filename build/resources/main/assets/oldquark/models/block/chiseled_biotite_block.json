@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/cube_column",
+    "textures": {
+        "end": "oldquark:block/chiseled_biotite_block_top",
+        "side": "oldquark:block/chiseled_biotite_block"
+    }
+}

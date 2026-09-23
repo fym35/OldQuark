@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:sea_lantern"
+        },
+        {
+            "item": "oldquark:elder_prismarine"
+        }
+    ],
+    "result": {
+        "item": "oldquark:elder_sea_lantern"
+    }
+}

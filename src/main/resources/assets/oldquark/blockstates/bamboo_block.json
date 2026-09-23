@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "axis=y":  { "model": "oldquark:block/bamboo_block" },
+        "axis=z":   { "model": "oldquark:block/bamboo_block", "x": 90 },
+        "axis=x":   { "model": "oldquark:block/bamboo_block", "x": 90, "y": 90 }
+    }
+}

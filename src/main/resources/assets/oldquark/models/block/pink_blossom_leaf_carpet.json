@@ -1,0 +1,6 @@
+{   
+    "parent": "oldquark:block/leaf_carpet",
+    "textures": {
+        "all": "oldquark:block/pink_blossom_leaves"
+    }
+}

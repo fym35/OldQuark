@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "oldquark:block/glowcelium_side",
+        "down": "minecraft:block/dirt",
+        "up": "oldquark:block/glowcelium_top",
+        "north": "oldquark:block/glowcelium_side",
+        "east": "oldquark:block/glowcelium_side",
+        "south": "oldquark:block/glowcelium_side",
+        "west": "oldquark:block/glowcelium_side"
+    }
+}
