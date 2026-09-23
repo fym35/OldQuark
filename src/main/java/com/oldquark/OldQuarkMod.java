@@ -2,20 +2,17 @@ package com.oldquark;
 
 import com.oldquark.init.OldQuarkBlocks;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 
-// The value here should match an entry in the META-INF/mods.toml file
+// The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(OldQuarkMod.MODID)
 public class OldQuarkMod {
 
     public static final String MODID = "oldquark";
 
-    public OldQuarkMod(FMLJavaModLoadingContext context) {
-        IEventBus modEventBus = context.getModEventBus();
-
+    public OldQuarkMod(IEventBus modEventBus) {
         OldQuarkBlocks.BLOCKS.register(modEventBus);
         OldQuarkBlocks.ITEMS.register(modEventBus);
 

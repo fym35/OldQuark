@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "minecraft:granite"
-    },
-    "result": "oldquark:granite_pavement",
-    "count": 1
-}

@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "minecraft:andesite"
-    },
-    "result": "oldquark:andesite_pavement",
-    "count": 1
-}

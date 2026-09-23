@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:charred_nether_bricks"
-    },
-    "result": "oldquark:charred_nether_bricks_stairs",
-    "count": 1
-}

@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:basalt_bricks"
+    },
+    "result": {
+        "id": "oldquark:basalt_bricks_slab",
+        "count": 2
+    }
+}

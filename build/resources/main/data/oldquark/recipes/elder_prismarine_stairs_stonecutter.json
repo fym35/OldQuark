@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:elder_prismarine"
-    },
-    "result": "oldquark:elder_prismarine_stairs",
-    "count": 1
-}

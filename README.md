@@ -1,6 +1,6 @@
 # Old Quark
 
-Port of most Quark 1.16.5 features that were removed in later versions to 1.20.1
+Port of most Quark 1.16.5 features that were removed in later versions to 1.21.1
 
 Mostly intended for porting existing 1.16.5 worlds to 1.20.1 (see Porting world section)
 
@@ -25,13 +25,11 @@ Glowshroom biomes no longer generate, but glowshrooms and glowcelium can be craf
 Intentionally not included, <a href="https://modrinth.com/mod/quark-quilts-n-stains"> use this mod instead </a>
 
 - Weather detector 
-- Speleothems
 - Dyed Item Frames
 - Turf
 
 Other mods that do the same thing (and do it better) exist, i recommend these
 <a href="https://www.curseforge.com/minecraft/mc-mods/weather-detector"> Weather Detector </a>
-<a href="https://www.curseforge.com/minecraft/mc-mods/simple-speleothems"> Owl's Simple Speleothems </a>
 <a href="https://modrinth.com/mod/fast-item-frames"> Fast Item Frames </a>
 <a href="https://modrinth.com/mod/O31gq87z"> Turf </a>
 
@@ -41,10 +39,10 @@ No need, it was a backport in 1.16.5 and the same exact blocks with the exact sa
 
 - Candles
 
-A vanilla feature in 1.20.1, no need to include it
+A vanilla feature from 1.18.2-on, no need to include it
 
 - Glowshroom biome
-- Elder prismarine biom
+- Elder prismarine biome
 
 As described above
 
@@ -55,6 +53,7 @@ As described above
 - Sandstone biome
 - Spider nest biome
 - Cave roots
+- Speleothems
 
 Otherwise, everything else from 1.16.5 is included
 
@@ -64,11 +63,13 @@ There is a RemapIDs mapping available that maps Old Quark and a bunch of other m
  - Old Quark
  - Quark QS
  - Weather Detector
- - Owl's Simple Speleothems
  - Fast Item Frames
  - Turf
  - Vertical Slabs Compat )
-to Quark's namespace, this is in the project's Releases
+to Quark's namespace, it also maps Minecraft features that were previously backported by Quark, but are now in Vanilla (e.g.: Deepslate)
+It also remaps some Quark features whose IDs were changed between the versions
+
+This is in the project's Releases
 
 
 That effectively ports the entire world as long as RemapIDs is loaded with the mapping
@@ -93,7 +94,7 @@ That effectively ports the entire world as long as RemapIDs is loaded with the m
 
 Everything in the repo itself inherits Quark's CC BY-NC-SA 3.0 license, as per the LICENSE file
 
-The RemapIDs mapping released in releases in Public Domain as <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" defined by Creative Commons </a>
+The RemapIDs mapping released in releases in Public Domain as <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en"> defined by Creative Commons CC0 </a>
 
 # Credits
 

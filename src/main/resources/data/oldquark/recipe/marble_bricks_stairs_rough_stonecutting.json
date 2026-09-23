@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:marble"
+    },
+    "result": {
+        "id": "oldquark:marble_bricks_stairs",
+        "count": 1
+    }
+}

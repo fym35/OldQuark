@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:polished_marble"
-    },
-    "result": "oldquark:polished_marble_stairs",
-    "count": 1
-}

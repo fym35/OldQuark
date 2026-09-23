@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:magma_bricks"
+    },
+    "result": {
+        "id": "oldquark:magma_bricks_wall",
+        "count": 1
+    }
+}

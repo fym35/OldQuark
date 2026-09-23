@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:charred_nether_bricks"
+    },
+    "result": {
+        "id": "oldquark:charred_nether_bricks_wall",
+        "count": 1
+    }
+}

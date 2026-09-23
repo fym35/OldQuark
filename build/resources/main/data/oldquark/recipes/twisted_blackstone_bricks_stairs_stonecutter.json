@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:twisted_blackstone_bricks"
-    },
-    "result": "oldquark:twisted_blackstone_bricks_stairs",
-    "count": 1
-}

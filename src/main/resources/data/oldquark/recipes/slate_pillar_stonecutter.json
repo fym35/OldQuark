@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:slate"
-    },
-    "result": "oldquark:slate_pillar",
-    "count": 1
-}

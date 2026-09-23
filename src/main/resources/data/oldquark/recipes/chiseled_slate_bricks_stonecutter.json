@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:slate"
-    },
-    "result": "oldquark:chiseled_slate_bricks",
-    "count": 1
-}

@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "oldquark:block/elder_prismarine_bricks",
-        "top": "oldquark:block/elder_prismarine_bricks",
-        "side": "oldquark:block/elder_prismarine_bricks"
-    }
-}

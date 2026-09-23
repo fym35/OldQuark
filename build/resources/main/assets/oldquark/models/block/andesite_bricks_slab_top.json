@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab_top",
-    "textures": {
-        "bottom": "oldquark:block/andesite_bricks",
-        "top": "oldquark:block/andesite_bricks",
-        "side": "oldquark:block/andesite_bricks"
-    }
-}

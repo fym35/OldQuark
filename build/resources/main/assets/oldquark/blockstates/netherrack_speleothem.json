@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/netherrack_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/netherrack_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/netherrack_speleothem_big" }
-    }
-}

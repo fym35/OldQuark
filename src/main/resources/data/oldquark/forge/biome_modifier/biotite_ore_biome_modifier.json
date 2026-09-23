@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "#minecraft:is_end",
-  "features": "oldquark:biotite_ore",
-  "step": "underground_ores"
-}

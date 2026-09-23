@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:biotite_block"
+        }
+    },
+    "result": {
+        "count": 6,
+        "id": "oldquark:biotite_block_slab"
+    }
+}

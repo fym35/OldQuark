@@ -1,9 +1,0 @@
-{
-    "type": "minecraft:blasting",
-    "ingredient": {
-        "item": "oldquark:biotite_ore"
-    },
-    "result": "oldquark:biotite",
-    "experience": 0.2,
-    "cookingtime": 100
-}

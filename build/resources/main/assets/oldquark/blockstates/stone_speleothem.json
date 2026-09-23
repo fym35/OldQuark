@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/stone_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/stone_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/stone_speleothem_big" }
-    }
-}

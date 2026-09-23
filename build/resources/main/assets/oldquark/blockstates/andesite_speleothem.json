@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/andesite_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/andesite_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/andesite_speleothem_big" }
-    }
-}

@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:smooth_biotite"
+    },
+    "result": {
+        "id": "oldquark:smooth_biotite_stairs",
+        "count": 1
+    }
+}

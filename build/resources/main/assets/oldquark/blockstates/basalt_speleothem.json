@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/basalt_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/basalt_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/basalt_speleothem_big" }
-    }
-}

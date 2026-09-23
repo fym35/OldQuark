@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:elder_prismarine"
+    },
+    "result": {
+        "id": "oldquark:elder_prismarine_wall",
+        "count": 1
+    }
+}

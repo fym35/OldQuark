@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "tag": "oldquark:slime_blocks"
+        },
+        {
+            "tag": "c:dyes/red"
+        }
+    ],
+    "result": {
+        "count": 1,
+        "id": "oldquark:red_slime_block"
+    }
+}

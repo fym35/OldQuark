@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:slate"
+    },
+    "result": {
+        "id": "oldquark:slate_pavement",
+        "count": 1
+    }
+}

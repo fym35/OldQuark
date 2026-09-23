@@ -1,8 +1,0 @@
-{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "oldquark:block/elder_prismarine",
-        "top": "oldquark:block/elder_prismarine",
-        "side": "oldquark:block/elder_prismarine"
-    }
-}

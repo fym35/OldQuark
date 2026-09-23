@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": {
+        "item": "oldquark:brimstone"
+    },
+    "result": {
+        "id": "oldquark:brimstone_slab",
+        "count": 2
+    }
+}

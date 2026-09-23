@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:polished_basalt"
-    },
-    "result": "oldquark:polished_basalt_stairs",
-    "count": 1
-}

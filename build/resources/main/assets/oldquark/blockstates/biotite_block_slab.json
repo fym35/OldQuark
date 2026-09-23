@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "oldquark:block/biotite_block_slab" },
-        "type=top": { "model": "oldquark:block/biotite_block_slab_top" },
-        "type=double": { "model": "oldquark:block/biotite_block" }
-    }
-}

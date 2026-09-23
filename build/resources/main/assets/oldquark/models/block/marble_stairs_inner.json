@@ -1,8 +1,0 @@
-{
-    "parent": "block/inner_stairs",
-    "textures": {
-        "bottom": "oldquark:block/marble",
-        "top": "oldquark:block/marble",
-        "side": "oldquark:block/marble"
-    }
-}

@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:polished_basalt"
-    },
-    "result": "oldquark:basalt_bricks_wall",
-    "count": 1
-}

@@ -1,6 +1,0 @@
-{
-  "parent": "oldquark:block/speleothem_small",
-  "textures": {
-    "block": "oldquark:block/slate"
-  }
-}

@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:twisted_blackstone_bricks"
+        }
+    },
+    "result": {
+        "count": 6,
+        "id": "oldquark:twisted_blackstone_bricks_wall"
+    }
+}

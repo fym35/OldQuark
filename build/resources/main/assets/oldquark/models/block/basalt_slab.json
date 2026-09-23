@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "oldquark:block/basalt",
-        "top": "oldquark:block/basalt",
-        "side": "oldquark:block/basalt"
-    }
-}

@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab_top",
-    "textures": {
-        "bottom": "oldquark:block/red_sandstone_bricks",
-        "top": "oldquark:block/red_sandstone_bricks",
-        "side": "oldquark:block/red_sandstone_bricks"
-    }
-}

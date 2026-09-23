@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:marble_bricks"
-    },
-    "result": "oldquark:marble_bricks_wall",
-    "count": 1
-}

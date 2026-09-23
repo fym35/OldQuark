@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:basalt"
+        }
+    },
+    "result": {
+        "count": 6,
+        "id": "oldquark:basalt_slab"
+    }
+}

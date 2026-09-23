@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:brimstone_bricks"
-    },
-    "result": "oldquark:brimstone_bricks_wall",
-    "count": 1
-}

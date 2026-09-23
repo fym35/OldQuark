@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab_top",
-    "textures": {
-        "bottom": "oldquark:block/permafrost",
-        "top": "oldquark:block/permafrost",
-        "side": "oldquark:block/permafrost"
-    }
-}

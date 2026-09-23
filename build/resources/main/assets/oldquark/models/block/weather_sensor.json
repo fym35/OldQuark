@@ -1,8 +1,0 @@
-{
-  "parent": "block/daylight_detector",
-  "textures": {
-    "particle": "oldquark:block/weather_sensor_top",
-    "top": "oldquark:block/weather_sensor_top",
-    "side": "oldquark:block/weather_sensor_side"
-  }
-}

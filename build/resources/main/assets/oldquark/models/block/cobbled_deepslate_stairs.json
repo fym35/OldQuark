@@ -1,8 +1,0 @@
-{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "oldquark:block/backport/cobbled_deepslate",
-        "top": "oldquark:block/backport/cobbled_deepslate",
-        "side": "oldquark:block/backport/cobbled_deepslate"
-    }
-}

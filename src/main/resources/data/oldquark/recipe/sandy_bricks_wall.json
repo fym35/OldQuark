@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:sandy_bricks"
+        }
+    },
+    "result": {
+        "count": 6,
+        "id": "oldquark:sandy_bricks_wall"
+    }
+}

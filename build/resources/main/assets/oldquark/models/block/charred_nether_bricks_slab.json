@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab",
-    "textures": {
-        "bottom": "oldquark:block/charred_nether_bricks",
-        "top": "oldquark:block/charred_nether_bricks",
-        "side": "oldquark:block/charred_nether_bricks"
-    }
-}

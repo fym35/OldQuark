@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:stonecutting",
-    "ingredient": {
-        "item": "oldquark:magma_bricks"
-    },
-    "result": "oldquark:magma_bricks_slab",
-    "count": 2
-}

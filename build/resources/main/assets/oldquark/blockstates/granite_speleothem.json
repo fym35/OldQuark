@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/granite_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/granite_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/granite_speleothem_big" }
-    }
-}

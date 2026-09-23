@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "size=small": { "model": "oldquark:block/diorite_speleothem_small" },
-        "size=medium": { "model": "oldquark:block/diorite_speleothem_medium" },
-        "size=big": { "model": "oldquark:block/diorite_speleothem_big" }
-    }
-}

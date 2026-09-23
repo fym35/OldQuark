@@ -1,8 +1,0 @@
-{
-    "parent": "block/outer_stairs",
-    "textures": {
-        "bottom": "oldquark:block/basalt",
-        "top": "oldquark:block/basalt",
-        "side": "oldquark:block/basalt"
-    }
-}

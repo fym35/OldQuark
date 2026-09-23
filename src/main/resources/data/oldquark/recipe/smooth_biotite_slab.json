@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "oldquark:smooth_biotite"
+        }
+    },
+    "result": {
+        "count": 6,
+        "id": "oldquark:smooth_biotite_slab"
+    }
+}

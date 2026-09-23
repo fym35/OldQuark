@@ -1,8 +1,0 @@
-{
-    "parent": "block/outer_stairs",
-    "textures": {
-        "bottom": "oldquark:block/cobbedstone",
-        "top": "oldquark:block/cobbedstone",
-        "side": "oldquark:block/cobbedstone"
-    }
-}

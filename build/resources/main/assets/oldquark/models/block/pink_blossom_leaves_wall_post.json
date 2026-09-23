@@ -1,6 +1,0 @@
-{
-    "parent": "block/template_wall_post",
-    "textures": {
-        "wall": "oldquark:block/pink_blossom_leaves"
-    }
-}

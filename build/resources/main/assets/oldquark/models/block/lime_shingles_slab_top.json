@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab_top",
-    "textures": {
-        "bottom": "oldquark:block/lime_shingles",
-        "top": "oldquark:block/lime_shingles",
-        "side": "oldquark:block/lime_shingles"
-    }
-}

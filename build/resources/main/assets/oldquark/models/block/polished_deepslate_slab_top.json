@@ -1,8 +1,0 @@
-{
-    "parent": "block/slab_top",
-    "textures": {
-        "bottom": "oldquark:block/backport/polished_deepslate",
-        "top": "oldquark:block/backport/polished_deepslate",
-        "side": "oldquark:block/backport/polished_deepslate"
-    }
-}

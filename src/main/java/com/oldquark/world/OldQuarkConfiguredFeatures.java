@@ -2,8 +2,7 @@ package com.oldquark.world;
 
 import com.oldquark.init.OldQuarkBlocks;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.worldgen.BootstapContext;
-import net.minecraft.data.worldgen.features.FeatureUtils;
+import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.valueproviders.ConstantInt;
@@ -55,7 +54,7 @@ public class OldQuarkConfiguredFeatures {
             );
 
     public static void bootstrap(
-            BootstapContext<ConfiguredFeature<?, ?>> context
+            BootstrapContext<ConfiguredFeature<?, ?>> context
     ) {
         registerBlossomTree(context, BLUE_BLOSSOM_TREE, OldQuarkBlocks.BLUE_BLOSSOM_LEAVES.get());
         registerBlossomTree(context, LAVENDER_BLOSSOM_TREE, OldQuarkBlocks.LAVENDER_BLOSSOM_LEAVES.get());
@@ -66,15 +65,15 @@ public class OldQuarkConfiguredFeatures {
     }
 
     private static void registerBlossomTree(
-            BootstapContext<ConfiguredFeature<?, ?>> context,
+            BootstrapContext<ConfiguredFeature<?, ?>> context,
             ResourceKey<ConfiguredFeature<?, ?>> key,
             net.minecraft.world.level.block.Block leaves
     ) {
-        FeatureUtils.register(
-                context,
+        context.register(
                 key,
-                Feature.TREE,
-                new TreeConfiguration.TreeConfigurationBuilder(
+                new ConfiguredFeature<>(
+                        Feature.TREE,
+                        new TreeConfiguration.TreeConfigurationBuilder(
                         BlockStateProvider.simple(Blocks.OAK_LOG),
                         new StraightTrunkPlacer(4, 2, 0),
 
@@ -89,6 +88,7 @@ public class OldQuarkConfiguredFeatures {
                 )
                         .ignoreVines()
                         .build()
+                )
         );
     }
 

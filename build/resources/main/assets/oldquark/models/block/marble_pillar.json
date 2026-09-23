@@ -1,7 +1,0 @@
-{
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "oldquark:block/marble_pillar_top",
-        "side": "oldquark:block/marble_pillar"
-    }
-}

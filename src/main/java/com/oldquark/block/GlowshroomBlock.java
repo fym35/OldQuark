@@ -1,5 +1,7 @@
 package com.oldquark.block;
 
+import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.oldquark.init.OldQuarkBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -14,6 +16,14 @@ import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class GlowshroomBlock extends BushBlock implements BonemealableBlock {
+
+    public static final MapCodec<GlowshroomBlock> CODEC = RecordCodecBuilder.mapCodec(
+            instance -> instance.group(propertiesCodec()).apply(instance, GlowshroomBlock::new));
+
+    @Override
+    protected MapCodec<? extends BushBlock> codec() {
+        return CODEC;
+    }
 
     public GlowshroomBlock(Properties properties) {
         super(properties);
@@ -61,8 +71,7 @@ public class GlowshroomBlock extends BushBlock implements BonemealableBlock {
     public boolean isValidBonemealTarget(
             LevelReader level,
             BlockPos pos,
-            BlockState state,
-            boolean isClient
+            BlockState state
     ) {
         return true;
     }

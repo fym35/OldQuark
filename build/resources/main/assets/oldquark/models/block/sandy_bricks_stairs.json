@@ -1,8 +1,0 @@
-{
-    "parent": "block/stairs",
-    "textures": {
-        "bottom": "oldquark:block/sandy_bricks",
-        "top": "oldquark:block/sandy_bricks",
-        "side": "oldquark:block/sandy_bricks"
-    }
-}
