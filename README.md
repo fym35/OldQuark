@@ -2,7 +2,7 @@
 
 Port of most Quark 1.16.5 features that were removed in later versions to 1.21.1
 
-Mostly intended for porting existing 1.16.5 worlds to 1.20.1 (see Porting world section)
+Mostly intended for porting existing 1.16.5 worlds to 1.21.1 (see Porting world section)
 
 # Changes
 
@@ -99,3 +99,8 @@ The RemapIDs mapping released in releases in Public Domain as <a href="https://c
 # Credits
 
 <a href="https://github.com/VazkiiMods/Quark"> Quark </a>, obviously
+
+# Note
+
+This project originally started development for 1.20.1, but has changed course to 1.21.1 throughout development
+Unfortunately, this means only 1.21.1 ended up being supported in the final released version and remains that way
