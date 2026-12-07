@@ -102,5 +102,5 @@ The RemapIDs mapping released in releases in Public Domain as <a href="https://c
 
 # Note
 
-This project originally started development for 1.20.1, but has changed course to 1.21.1 throughout development
+This project originally started development for 1.20.1, but has changed course to 1.21.1 throughout development <br>
 Unfortunately, this means only 1.21.1 ended up being supported in the final released version and remains that way
