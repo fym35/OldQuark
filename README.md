@@ -28,7 +28,7 @@ Intentionally not included, <a href="https://modrinth.com/mod/quark-quilts-n-sta
 - Dyed Item Frames
 - Turf
 
-Other mods that do the same thing (and do it better) exist, i recommend these
+Other mods that do the same thing (and do it better) exist, i recommend these <br>
 <a href="https://www.curseforge.com/minecraft/mc-mods/weather-detector"> Weather Detector </a> <br>
 <a href="https://modrinth.com/mod/fast-item-frames"> Fast Item Frames </a> <br>
 <a href="https://modrinth.com/mod/O31gq87z"> Turf </a>
