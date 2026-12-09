@@ -63,9 +63,8 @@ There is a RemapIDs mapping available that maps Old Quark and a bunch of other m
  - Old Quark
  - Quark QS
  - Weather Detector
- - Fast Item Frames
  - Turf
- - Vertical Slabs Compat )
+ - Vertical Slabs Compat ) <br>
 to Quark's namespace, it also maps Minecraft features that were previously backported by Quark, but are now in Vanilla (e.g.: Deepslate)
 It also remaps some Quark features whose IDs were changed between the versions
 
