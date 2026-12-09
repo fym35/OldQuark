@@ -65,14 +65,14 @@ There is a RemapIDs mapping available that maps Old Quark and a bunch of other m
  - Turf
  - Vertical Slabs Compat ) <br>
  
-to Quark's namespace, it also maps Minecraft features that were previously backported by Quark, but are now in Vanilla (e.g.: Deepslate)
+to Quark's namespace, it also maps Minecraft features that were previously backported by Quark, but are now in Vanilla (e.g.: Deepslate) <br>
 It also remaps some Quark features whose IDs were changed between the versions
 
 This is in the project's Releases
 
-
 That effectively ports the entire world as long as RemapIDs is loaded with the mapping
 
+<details>
 <summary>How to use the premade mapping (Port your world)</summary>
 
  1. Install the following mods
@@ -88,6 +88,7 @@ That effectively ports the entire world as long as RemapIDs is loaded with the m
  2. Download old_quark_mappings.json from Old Quark's Releases
  3. Put old_quark_mappings.json into [YOUR .minecraft FOLDER]/config/remapids/remaps/
  4. Done
+</details>
 
 # Licensing
 
