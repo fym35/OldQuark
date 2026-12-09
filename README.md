@@ -80,8 +80,6 @@ That effectively ports the entire world as long as RemapIDs is loaded with the m
      - Old Quark
      - Quark QS
      - Weather Detector
-     - Owl's Simple Speleothems
-     - Fast Item Frames
      - Vertical Slabs Compat
      - Turf
      - RemapIDs
