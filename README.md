@@ -20,7 +20,6 @@ Glowshroom biomes no longer generate, but glowshrooms and glowcelium can be craf
 
 - Quilted Wool
 - Stained Planks
-<br>
 
 Intentionally not included, <a href="https://modrinth.com/mod/quark-quilts-n-stains"> use this mod instead </a>
 
